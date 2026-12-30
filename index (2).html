@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexaScale Digital | Performance Marketing &amp; Growth Agency in Hyderabad</title>
+  <meta name="description" content="Data-driven performance marketing agency in Hyderabad. Google Ads, Meta Ads, DV360, SEO, AEO &amp; GEO, and conversion landing pages that turn ad spend into qualified leads." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-dark: #070b14;
+      --bg-card: #0f172a;
+      --bg-surface: #f8fafc;
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-light: #e2e8f0;
+      --text-light-muted: #94a3b8;
+      --border-light: #e2e8f0;
+      --border-dark: rgba(148, 163, 184, 0.18);
+      --radius: 14px;
+      --shadow-lg: 0 24px 50px -12px rgba(2, 6, 23, 0.35);
+      --shadow-sm: 0 8px 24px -8px rgba(15, 23, 42, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-main);
+      background: #ffffff;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+
+    .navbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(7, 11, 20, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-dark);
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 20px; }
+    .logo {
+      display: flex; align-items: center; gap: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 1.2rem; color: #ffffff;
+    }
+    .logo-mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, #6366f1, #10b981);
+      display: grid; place-items: center; font-size: 1rem; font-weight: 800; color: #ffffff;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 28px; list-style: none;
+      color: var(--text-light-muted); font-size: 0.94rem; font-weight: 500;
+    }
+    .nav-links a:hover { color: #ffffff; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 10px; font-weight: 600; font-size: 0.95rem;
+      cursor: pointer; border: none; transition: all 0.2s ease;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #4f46e5, #6366f1); color: #ffffff;
+      box-shadow: 0 10px 22px -6px rgba(79, 70, 229, 0.55);
+    }
+    .btn-primary:hover { background: linear-gradient(135deg, #4338ca, #4f46e5); transform: translateY(-1px); }
+    .btn-primary:disabled { opacity: 0.7; cursor: not-allowed; transform: none; }
+
+    .hero {
+      background:
+        radial-gradient(circle at 12% 18%, rgba(99, 102, 241, 0.22), transparent 42%),
+        radial-gradient(circle at 86% 12%, rgba(16, 185, 129, 0.16), transparent 36%),
+        var(--bg-dark);
+      color: #ffffff; padding: 64px 0 84px;
+    }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: 48px; align-items: start; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #6ee7b7; font-size: 0.82rem; font-weight: 600; margin-bottom: 20px;
+    }
+    .badge-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+    .hero h1 { font-size: clamp(2.15rem, 4vw, 3.35rem); font-weight: 800; margin-bottom: 20px; color: #ffffff; }
+    .hero h1 span {
+      background: linear-gradient(90deg, #818cf8, #34d399);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .hero-sub { font-size: 1.08rem; color: var(--text-light-muted); margin-bottom: 28px; max-width: 560px; }
+    .hero-checks { list-style: none; display: grid; gap: 12px; margin-bottom: 34px; }
+    .hero-checks li { display: flex; align-items: center; gap: 10px; color: var(--text-light); font-size: 0.96rem; }
+    .check-icon {
+      width: 22px; height: 22px; border-radius: 50%; background: rgba(16, 185, 129, 0.18);
+      color: #34d399; display: inline-grid; place-items: center; font-size: 0.78rem; font-weight: 700; flex-shrink: 0;
+    }
+    .metrics-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-top: 26px; border-top: 1px solid var(--border-dark); }
+    .metric-box strong { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.65rem; color: #ffffff; }
+    .metric-box span { font-size: 0.84rem; color: var(--text-light-muted); }
+
+    .form-card {
+      background: #ffffff; color: var(--text-main); border-radius: 18px; padding: 30px;
+      box-shadow: var(--shadow-lg); border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+    .form-header { margin-bottom: 20px; }
+    .form-header h2 { font-size: 1.45rem; margin-bottom: 6px; color: var(--text-main); }
+    .form-header p { font-size: 0.9rem; color: var(--text-muted); }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group.full { grid-column: 1 / -1; }
+    .form-group label { font-size: 0.84rem; font-weight: 600; color: #1e293b; }
+    .req { color: #dc2626; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 11px 13px; border: 1px solid #cbd5e1; border-radius: 9px;
+      font-family: inherit; font-size: 0.93rem; color: #0f172a; background: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+    }
+    .form-group textarea { resize: vertical; min-height: 78px; }
+    .consent-row { display: flex; align-items: flex-start; gap: 10px; font-size: 0.8rem; color: var(--text-muted); margin-top: 2px; }
+    .consent-row input[type="checkbox"] { width: 16px; height: 16px; margin-top: 2px; accent-color: var(--primary); flex-shrink: 0; }
+    .submit-btn { width: 100%; padding: 14px; font-size: 1rem; margin-top: 6px; }
+    .form-note { text-align: center; font-size: 0.78rem; color: #64748b; margin-top: 10px; }
+    .status-box { display: none; margin-top: 12px; padding: 11px 14px; border-radius: 9px; font-size: 0.86rem; line-height: 1.45; }
+    .status-box.error { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+    .spinner {
+      display: none; width: 16px; height: 16px; border: 2px solid rgba(255, 255, 255, 0.35);
+      border-top-color: #ffffff; border-radius: 50%; animation: spin 0.75s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    section.section { padding: 80px 0; }
+    section.section-alt { background: var(--bg-surface); }
+    .section-head { text-align: center; max-width: 680px; margin: 0 auto 48px; }
+    .eyebrow {
+      display: inline-block; font-size: 0.8rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--primary); margin-bottom: 10px;
+    }
+    .section-head h2 { font-size: clamp(1.75rem, 3vw, 2.35rem); margin-bottom: 12px; }
+    .section-head p { color: var(--text-muted); font-size: 1rem; }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .card {
+      background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius);
+      padding: 26px; box-shadow: var(--shadow-sm); transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .card:hover { transform: translateY(-3px); border-color: #c7d2fe; }
+    .card-icon {
+      width: 44px; height: 44px; border-radius: 11px; background: #eef2ff; color: var(--primary);
+      display: grid; place-items: center; font-weight: 800; font-size: 1.15rem; margin-bottom: 16px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .card p { color: var(--text-muted); font-size: 0.93rem; }
+
+    .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .step-card { background: #ffffff; border: 1px solid var(--border-light); border-radius: var(--radius); padding: 24px; }
+    .step-num {
+      display: inline-block; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800;
+      font-size: 0.85rem; color: var(--primary); background: #eef2ff; padding: 4px 10px;
+      border-radius: 999px; margin-bottom: 14px;
+    }
+    .step-card h3 { font-size: 1.06rem; margin-bottom: 8px; }
+    .step-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    .results-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .result-card { background: var(--bg-dark); color: #ffffff; border-radius: var(--radius); padding: 28px; border: 1px solid var(--border-dark); }
+    .result-tag { font-size: 0.78rem; font-weight: 600; color: #6ee7b7; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 10px; }
+    .result-stat { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 2.1rem; font-weight: 800; margin-bottom: 8px; }
+    .result-card p { color: var(--text-light-muted); font-size: 0.92rem; }
+
+    .faq-list { max-width: 780px; margin: 0 auto; display: grid; gap: 14px; }
+    details.faq-item { background: #ffffff; border: 1px solid var(--border-light); border-radius: 12px; padding: 18px 22px; }
+    details.faq-item summary {
+      font-weight: 600; font-size: 1rem; cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    }
+    details.faq-item summary::after { content: "+"; font-size: 1.3rem; color: var(--primary); font-weight: 700; }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p { margin-top: 12px; color: var(--text-muted); font-size: 0.94rem; }
+
+    .cta-banner { background: linear-gradient(135deg, #0f172a, #1e1b4b); color: #ffffff; border-radius: 20px; padding: 50px 32px; text-align: center; }
+    .cta-banner h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); margin-bottom: 12px; }
+    .cta-banner p { color: var(--text-light-muted); max-width: 580px; margin: 0 auto 24px; }
+
+    footer { background: var(--bg-dark); color: var(--text-light-muted); padding: 46px 0 32px; border-top: 1px solid var(--border-dark); font-size: 0.9rem; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+    .footer-links { display: flex; gap: 20px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #ffffff; }
+
+    @media (max-width: 960px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .cards-grid, .results-grid, .process-grid { grid-template-columns: 1fr 1fr; }
+      .nav-links { display: none; }
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 40px 0 58px; }
+      .form-card { padding: 22px; }
+      .form-grid, .cards-grid, .process-grid, .results-grid { grid-template-columns: 1fr; }
+      .metrics-row { grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+      .metric-box strong { font-size: 1.3rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">N</span>
+        <span>NexaScale Digital</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How It Works</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#lead-form" class="btn btn-primary">Book Free Strategy Call</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Hyderabad Growth &amp; Performance Marketing Agency
+        </div>
+        <h1>Turn Your Ad Spend Into <span>Predictable, Qualified Leads</span></h1>
+        <p class="hero-sub">
+          Full-funnel Google Ads, Meta Ads, DV360, SEO, AEO &amp; GEO, and conversion-engineered landing pages built to deliver measurable pipeline and ROI—not vanity clicks.
+        </p>
+
+        <ul class="hero-checks">
+          <li><span class="check-icon">&#10003;</span> Transparent ROI tracking with GA4, Tag Manager &amp; CRM integration</li>
+          <li><span class="check-icon">&#10003;</span> Dedicated senior performance strategists—no junior handoffs</li>
+          <li><span class="check-icon">&#10003;</span> Custom 30-minute discovery call &amp; actionable growth roadmap</li>
+        </ul>
+
+        <div class="metrics-row">
+          <div class="metric-box"><strong>3.8x+</strong><span>Avg. Client ROAS</span></div>
+          <div class="metric-box"><strong>&lt;24 Hrs</strong><span>Response Guarantee</span></div>
+          <div class="metric-box"><strong>100%</strong><span>Transparent Reporting</span></div>
+        </div>
+      </div>
+
+      <div class="form-card" id="lead-form">
+        <div class="form-header">
+          <h2>Book Your Free Strategy Call</h2>
+          <p>Tell us about your business goals. We reply within 24 hours.</p>
+        </div>
+
+        <form id="strategyLeadForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Work Email <span class="req">*</span></label>
+              <input type="email" id="email" name="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+            </div>
+
+            <div class="form-group">
+              <label for="service">Primary Service <span class="req">*</span></label>
+              <select id="service" name="service" required>
+                <option value="">Select a service</option>
+                <option value="Google Ads &amp; Search">Google Ads &amp; Search</option>
+                <option value="Meta Ads (Facebook &amp; Instagram)">Meta Ads (Facebook &amp; Instagram)</option>
+                <option value="DV360 &amp; Programmatic">DV360 &amp; Programmatic</option>
+                <option value="SEO, AEO &amp; GEO">SEO, AEO &amp; GEO</option>
+                <option value="Web Design &amp; Landing Pages">Web Design &amp; Landing Pages</option>
+                <option value="Full-Funnel Performance Marketing">Full-Funnel Performance Marketing</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="budget">Monthly Marketing Budget <span class="req">*</span></label>
+              <select id="budget" name="budget" required>
+                <option value="">Select budget</option>
+                <option value="Under ₹25,000">Under ₹25,000</option>
+                <option value="₹25,000 – ₹50,000">₹25,000 – ₹50,000</option>
+                <option value="₹50,000 – ₹1,00,000">₹50,000 – ₹1,00,000</option>
+                <option value="₹1,00,000 – ₹5,00,000">₹1,00,000 – ₹5,00,000</option>
+                <option value="Above ₹5,00,000">Above ₹5,00,000</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="website">Website / Business Name (Optional)</label>
+              <input type="text" id="website" name="website" placeholder="https://yourbusiness.com or Brand Name" />
+            </div>
+
+            <div class="form-group full">
+              <label for="goals">What do you want to achieve?</label>
+              <textarea id="goals" name="goals" placeholder="e.g., Generate qualified leads, lower cost per acquisition, revamp landing page..."></textarea>
+            </div>
+
+            <div class="form-group full">
+              <label class="consent-row">
+                <input type="checkbox" id="consent" name="consent" required checked />
+                <span>I agree to be contacted by call, WhatsApp, or email regarding my strategy call request.</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+            <span class="spinner" id="btnSpinner"></span>
+            <span id="btnText">Book My Free Strategy Call</span>
+          </button>
+
+          <div class="status-box" id="formStatus" role="alert"></div>
+          <p class="form-note">100% free consultation &bull; No lock-in contracts &bull; Your details stay private</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">What We Do</span>
+        <h2>Performance Channels Built to Scale Pipeline</h2>
+        <p>Every campaign, landing page, and analytics tag works together to convert attention into revenue.</p>
+      </div>
+      <div class="cards-grid">
+        <article class="card"><div class="card-icon">G</div><h3>Google Ads &amp; Search</h3><p>High-intent Search, Performance Max, and YouTube campaigns engineered to capture buyers actively looking for your solution.</p></article>
+        <article class="card"><div class="card-icon">M</div><h3>Meta Ads (FB &amp; IG)</h3><p>Scroll-stopping creative testing, Conversion API tracking, and retargeting funnels that turn cold audiences into booked calls.</p></article>
+        <article class="card"><div class="card-icon">P</div><h3>DV360 &amp; Programmatic</h3><p>Precision audience targeting across premium display, connected TV, and video inventory with strict brand-safety controls.</p></article>
+        <article class="card"><div class="card-icon">S</div><h3>SEO, AEO &amp; GEO</h3><p>Technical SEO, local visibility, and AI-search optimization so your brand ranks across Google Search and generative engines.</p></article>
+        <article class="card"><div class="card-icon">W</div><h3>Conversion Landing Pages</h3><p>Fast, mobile-first websites and dedicated ad landing pages connected directly to your CRM, Sheets, and WhatsApp alerts.</p></article>
+        <article class="card"><div class="card-icon">A</div><h3>Analytics &amp; Attribution</h3><p>Clean GA4, GTM, and offline conversion tracking so you know the exact cost per lead and return on every rupee spent.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="process">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Process</span>
+        <h2>From First Call to Scalable Growth</h2>
+        <p>A clear, structured 4-step sprint designed to eliminate wasted ad spend quickly.</p>
+      </div>
+      <div class="process-grid">
+        <div class="step-card"><span class="step-num">STEP 01</span><h3>Discovery &amp; Audit</h3><p>We review your current ad accounts, landing pages, conversion tracking, and target unit economics.</p></div>
+        <div class="step-card"><span class="step-num">STEP 02</span><h3>Funnel Blueprint</h3><p>We map your channel mix, keyword/audience strategy, ad messaging, and lead qualification flow.</p></div>
+        <div class="step-card"><span class="step-num">STEP 03</span><h3>Launch &amp; Tracking</h3><p>Campaigns go live with verified GA4, pixel/CAPI events, and instant CRM or Google Sheets lead routing.</p></div>
+        <div class="step-card"><span class="step-num">STEP 04</span><h3>Optimize &amp; Scale</h3><p>Weekly bid, creative, and landing-page experiments focused on lowering CPL and growing qualified sales.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="results">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Proven Outcomes</span>
+        <h2>Built for Measurable ROI</h2>
+        <p>Representative performance benchmarks achieved through disciplined funnel governance and testing.</p>
+      </div>
+      <div class="results-grid">
+        <div class="result-card"><div class="result-tag">Real Estate &amp; Villas</div><div class="result-stat">-42% CPL</div><p>Restructured Google Search &amp; Meta lead funnels with instant CRM routing, cutting cost per qualified site visit by 42%.</p></div>
+        <div class="result-card"><div class="result-tag">B2B SaaS &amp; Services</div><div class="result-stat">3.6x Pipeline</div><p>Paired high-intent search capture with dedicated conversion landing pages to triple qualified demo bookings in 90 days.</p></div>
+        <div class="result-card"><div class="result-tag">D2C &amp; E-Commerce</div><div class="result-stat">4.4x ROAS</div><p>Implemented server-side tracking, creative testing sprints, and automated retention flows to profitably scale ad spend.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open><summary>How quickly will you reply after I submit the form?</summary><p>We review every inquiry and respond within 24 hours via phone, WhatsApp, or email to confirm your preferred 30-minute discovery call slot.</p></details>
+        <details class="faq-item"><summary>Is the initial strategy call really free?</summary><p>Yes. The 30-minute discovery call is completely free with no obligation. You leave with concrete feedback on your funnel, ad spend, and growth opportunities.</p></details>
+        <details class="faq-item"><summary>Do you work with clients outside Hyderabad?</summary><p>Yes. While we are based in Hyderabad, we partner with growth-focused businesses across India, North America, APAC, and Europe.</p></details>
+        <details class="faq-item"><summary>How do you track ROI and lead quality?</summary><p>We configure GA4, Google Tag Manager, ad platform conversions, and direct Google Sheets or CRM lead sync so every inquiry is tracked back to its exact campaign.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to Turn Ad Spend Into Qualified Pipeline?</h2>
+        <p>Book a free 30-minute strategy session and get a tailored growth roadmap for your business.</p>
+        <a href="#lead-form" class="btn btn-primary">Claim My Free Strategy Call</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#fff;">NexaScale Digital</strong> &bull; Hyderabad, Telangana, India
+        <div style="margin-top:4px;font-size:0.82rem;">Email: <a href="mailto:raghu2005.m@gmail.com" style="color:#a5b4fc;">raghu2005.m@gmail.com</a></div>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#results">Results</a>
+        <a href="#lead-form">Book Call</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // PASTE YOUR DEPLOYED GOOGLE APPS SCRIPT WEB APP URL (ENDING IN /exec)
+    // =========================================================================
+    const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzZtY_QJy2SMYI7291NTwmrF4yM5vPW5wzRzuUWc38zVp1fAPRZAur4aGXvKGBFybvvrg/exec";
+
+    const form = document.getElementById("strategyLeadForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const btnText = document.getElementById("btnText");
+    const btnSpinner = document.getElementById("btnSpinner");
+    const formStatus = document.getElementById("formStatus");
+
+    function showStatus(type, message) {
+      formStatus.className = "status-box " + type;
+      formStatus.textContent = message;
+    }
+
+    function clearStatus() {
+      formStatus.className = "status-box";
+      formStatus.textContent = "";
+    }
+
+    function setLoading(isLoading) {
+      submitBtn.disabled = isLoading;
+      btnSpinner.style.display = isLoading ? "inline-block" : "none";
+      btnText.textContent = isLoading ? "Submitting your request..." : "Book My Free Strategy Call";
+    }
+
+    function generateLeadRef() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      return `NS-${y}${m}${d}-${rand}`;
+    }
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      clearStatus();
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const service = document.getElementById("service").value;
+      const budget = document.getElementById("budget").value;
+      const website = document.getElementById("website").value.trim();
+      const goals = document.getElementById("goals").value.trim();
+      const consent = document.getElementById("consent").checked;
+
+      if (!fullName || !email || !phone || !service || !budget) {
+        showStatus("error", "Please fill in all required fields marked with *.");
+        return;
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        showStatus("error", "Please enter a valid email address.");
+        return;
+      }
+
+      if (!consent) {
+        showStatus("error", "Please check the consent box so we can reach out regarding your request.");
+        return;
+      }
+
+      const scriptUrl = GOOGLE_SCRIPT_URL.trim();
+      if (
+        !scriptUrl ||
+        scriptUrl.includes("PASTE_YOUR_GOOGLE_APPS_SCRIPT") ||
+        !scriptUrl.startsWith("https://script.google.com/macros/s/") ||
+        !scriptUrl.endsWith("/exec")
+      ) {
+        showStatus(
+          "error",
+          "Setup needed: Replace GOOGLE_SCRIPT_URL in index.html with your deployed Google Apps Script Web App URL ending in /exec."
+        );
+        return;
+      }
+
+      const leadRef = generateLeadRef();
+      const submittedAt = new Date().toLocaleString("en-IN", { timeZone: "Asia/Kolkata" });
+
+      const payload = {
+        leadRef: leadRef,
+        submittedAt: submittedAt,
+        fullName: fullName,
+        email: email,
+        phone: phone,
+        website: website || "Not provided",
+        service: service,
+        budget: budget,
+        goals: goals || "Not provided",
+        pageUrl: window.location.href
+      };
+
+      setLoading(true);
+
+      try {
+        // Using text/plain;charset=utf-8 + redirect: "follow" avoids CORS preflight issues with Google Apps Script
+        const response = await fetch(scriptUrl, {
+          method: "POST",
+          redirect: "follow",
+          headers: {
+            "Content-Type": "text/plain;charset=utf-8"
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const resultText = await response.text();
+        let resultJson = null;
+        try {
+          resultJson = JSON.parse(resultText);
+        } catch (_) {
+          throw new Error(
+            "Apps Script returned an unexpected page instead of JSON. Confirm 'Who has access' is set to 'Anyone' in your Web App deployment."
+          );
+        }
+
+        if (!response.ok || !resultJson || resultJson.status !== "success") {
+          throw new Error((resultJson && resultJson.message) || "Google Apps Script could not save the row.");
+        }
+
+        try {
+          sessionStorage.setItem("latestLeadSubmission", JSON.stringify(payload));
+        } catch (_) {}
+
+        const redirectParams = new URLSearchParams({
+          ref: leadRef,
+          name: fullName,
+          service: service,
+          budget: budget
+        });
+        window.location.href = "thankyou.html?" + redirectParams.toString();
+      } catch (err) {
+        console.error("Lead submission error:", err);
+        showStatus(
+          "error",
+          "Could not submit to Google Sheets (" + err.message + "). Open your /exec Web App URL in an Incognito tab to verify 'Who has access' is set to 'Anyone'."
+        );
+        setLoading(false);
+      }
+    });
+  </script>
+</body>
+</html>
